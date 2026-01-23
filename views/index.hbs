@@ -1,0 +1,33 @@
+
+<div class="pagination-container">
+    <a class="none-selectable has-pointer btn" href="/{{{prev}}}"><</a>
+    <a class="none-selectable has-pointer btn" href="/{{{next}}}">></a>
+</div>
+<table>
+    <thead>
+    <tr>
+        <th class="column none-selectable">Источник</th>
+        <th class="column none-selectable">Ссылка</th>
+        <th class="column none-selectable">CVE</th>
+        <th class="column none-selectable">Дата внесения</th>
+        <th class="column none-selectable">Название</th>
+        <th class="column none-selectable">CVSS</th>
+        <th class="column none-selectable">Price_one</th>
+        <th class="column none-selectable">Описание</th>
+    </tr>
+    </thead>
+    <tbody>
+    {{#each data}}
+        <tr>
+            <td>{{this.title}}</td>
+            <td><a class="link" href="{{this.link}}">Ссылка</a></td>
+            <td>{{this.cve}}</td>
+            <td>{{this.joining_date}}</td>
+            <td>{{this.name}}</td>
+            <td>{{this.cvss}}</td>
+            <td>{{this.price_one}}</td>
+            <td class="description">{{this.etc}}</td>
+        </tr>
+    {{/each}}
+    </tbody>
+</table>
