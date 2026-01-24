@@ -11,12 +11,19 @@ class Helper {
         return new Date().getFullYear();
     }
 
-    async sendToDb(source_id, cve, cvss, etc, path, public_date = null) {
+    async sendToDb(source_id, cve, cvss, etc, path) {
+        const check = await this.DB.query(
+            `SELECT cve, cvss, etc FROM public.vulnerabilities
+                WHERE source_id=$1 AND cve=$2 AND cvss=$3 and etc=$4`,
+            [source_id, cve, cvss, etc]
+        );
+
+        if (check.rows.length > 0) return;
 
         const result = await this.DB.query(
             `INSERT INTO 
-                    public.vulnerabilities(source_id, cve, cvss, etc, path, public_date) 
-                    VALUES ($1,$2,$3,$4,$5,$6) 
+                    public.vulnerabilities(source_id, cve, cvss, etc, path) 
+                    VALUES ($1,$2,$3,$4,$5) 
                     ON CONFLICT (source_id, UPPER(cve))
                     DO UPDATE SET
                         cvss = EXCLUDED.cvss,
@@ -24,9 +31,9 @@ class Helper {
                     WHERE (public.vulnerabilities.cvss IS DISTINCT FROM EXCLUDED.cvss
                         OR public.vulnerabilities.etc  IS DISTINCT FROM EXCLUDED.etc) 
                         AND public.vulnerabilities.source_id IS NOT DISTINCT FROM EXCLUDED.source_id;`,
-            [source_id, cve, cvss, etc, path, public_date]
+            [source_id, cve, cvss, etc, path]
         );
-        if (result.rowCount > 0) {
+        if (result.rows.length > 0) {
             console.log(`${source_id === 1 ? 'Mozilla' : 'RedHat'} ${result.command}ED ${cve}`)
         }
     }
@@ -38,17 +45,6 @@ class Helper {
                 ORDER BY path DESC
                 LIMIT 1;`);
         return (result.rows.length > 0 ? result.rows[0].path : null);
-    }
-
-    // последняя добавленная дата в базу (наименьшая)
-    async getLastPublicDate() {
-        const result = await this.DB.query(
-            `SELECT public_date FROM public.vulnerabilities
-                WHERE source_id=2
-                ORDER BY public_date ASC
-                LIMIT 1;`);
-
-        return (result.rows.length > 0 ? result.rows[0].public_date : null);
     }
 
     async setJob(func) {

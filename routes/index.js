@@ -29,8 +29,6 @@ function jsonToCsv(data) {
 }
 
 
-
-
 router.get('/csv', async function (req, res, next) {
     try {
         const pool = await initDb();

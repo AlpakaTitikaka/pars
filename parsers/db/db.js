@@ -68,8 +68,7 @@ async function initDb() {
                     cvss numeric(4,1) DEFAULT 0.0 CHECK (cvss BETWEEN 0 AND 10),
                     price_one money,
                     etc text NOT NULL,
-                    path character varying(50) NOT NULL,
-                    public_date timestamp without time zone
+                    path character varying(50) NOT NULL
                 );
 
                 ALTER TABLE IF EXISTS public.vulnerabilities

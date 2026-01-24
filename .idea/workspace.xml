@@ -4,7 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="16e4f5b9-787e-4a5c-811e-f831665c8128" name="Changes" comment="db script execution fixed" />
+    <list default="true" id="16e4f5b9-787e-4a5c-811e-f831665c8128" name="Changes" comment="add project">
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/parsers/Helper.js" beforeDir="false" afterPath="$PROJECT_DIR$/parsers/Helper.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/parsers/RedHat.js" beforeDir="false" afterPath="$PROJECT_DIR$/parsers/RedHat.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/parsers/db/db.js" beforeDir="false" afterPath="$PROJECT_DIR$/parsers/db/db.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/routes/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/routes/index.js" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -16,6 +23,9 @@
         <option value="JavaScript File" />
       </list>
     </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 8
@@ -30,7 +40,7 @@
   "keyToString": {
     "Node.js.Helper.js.executor": "Run",
     "Node.js.Mozilla.js.executor": "Run",
-    "Node.js.bin\\www.executor": "Run",
+    "Node.js.bin\\www.executor": "Debug",
     "Node.js.test.js.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -65,6 +75,8 @@
       <workItem from="1769168552034" duration="2001000" />
       <workItem from="1769170574565" duration="171000" />
       <workItem from="1769170997797" duration="25000" />
+      <workItem from="1769171186966" duration="4052000" />
+      <workItem from="1769255522206" duration="5047000" />
     </task>
     <task id="LOCAL-00001" summary="add project">
       <option name="closed" value="true" />
@@ -82,15 +94,52 @@
       <option name="project" value="LOCAL" />
       <updated>1769169272612</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="add project">
+      <option name="closed" value="true" />
+      <created>1769171344515</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1769171344515</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="add project" />
     <MESSAGE value="db script execution fixed" />
-    <option name="LAST_COMMIT_MESSAGE" value="db script execution fixed" />
+    <MESSAGE value="add project" />
+    <option name="LAST_COMMIT_MESSAGE" value="add project" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/parsers/Helper.js</url>
+          <line>52</line>
+          <properties lambdaOrdinal="-1" />
+          <option name="timeStamp" value="11" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/parsers/RedHat.js</url>
+          <line>25</line>
+          <properties lambdaOrdinal="-1" />
+          <option name="timeStamp" value="13" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
